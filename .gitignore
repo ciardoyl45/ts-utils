@@ -1,0 +1,5 @@
+# ciardoyl45/ts-utils
+*.log
+*.swp
+node_modules/
+dist/
